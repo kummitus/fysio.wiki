@@ -31,5 +31,5 @@ src/
   - NavBar/
   - Publication/
   - PublicationTable/
-  - Tag/
-  - TagList/
+  - Category/
+  - CategoryList/
