@@ -6,12 +6,12 @@ Back-end is Ruby on Rails project. It serves API endpoints that are consumed by 
 
 app/
 - models/
-- - author.rb
-- - category.rb
-- - layer.rb
-- - link.rb
-- - publication.rb
-- - user.rb
+  - author.rb
+  - category.rb
+  - layer.rb
+  - link.rb
+  - publication.rb
+  - user.rb
 
 ## Front-end
 
@@ -25,11 +25,11 @@ src/
 - index.js
 - App.js
 - Components/
-- - IndexView/
-- - Layer/
-- - LayerList/
-- - NavBar/
-- - Publication/
-- - PublicationTable/
-- - Tag/
-- - TagList/
+  - IndexView/
+  - Layer/
+  - LayerList/
+  - NavBar/
+  - Publication/
+  - PublicationTable/
+  - Tag/
+  - TagList/
